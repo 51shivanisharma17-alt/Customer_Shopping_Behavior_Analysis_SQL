@@ -33,7 +33,7 @@ The dataset is used to perform data cleaning, exploratory data analysis, and SQL
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -50,7 +50,7 @@ The dataset is used to perform data cleaning, exploratory data analysis, and SQL
 
 ---
 
-## 🚀 Project Steps
+## Project Steps
 
 ### 1. Data Loading (Python)
 
